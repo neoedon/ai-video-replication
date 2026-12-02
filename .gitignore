@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+work/
+output/
+davinci_export/
+*.mp4
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.webp
+job*.json
