@@ -1,6 +1,6 @@
 ---
 name: ai-video-replication
-description: Universal end-to-end AI Video-to-Video (V2V) replication workflow: pre-flight reference breakdown, 5-route replication strategy (restyle, ad reskin, timeline-scripted rebuild, zero-clone multi-image reshoot, and frame-accurate kinetic slide reels), automated side-by-side comparison QA (cross-platform ffmpeg, Editroom MCP, and DaVinci Resolve FCPXML/Lua export). Defaults to Higgsfield CLI for cloud generation while supporting any V2V/I2V/image-gen backend. Use when replicating or adapting reference ads, brand films, title sequences, or viral short videos, comparing original vs. AI outputs side-by-side, or building an automated V2V pipeline.
+description: "Universal end-to-end AI Video-to-Video (V2V) replication workflow covering pre-flight reference breakdown, 5-route replication strategy (restyle, ad reskin, timeline-scripted rebuild, zero-clone multi-image reshoot, and frame-accurate kinetic slide reels), and automated side-by-side comparison QA (cross-platform ffmpeg, Editroom MCP, and DaVinci Resolve FCPXML/Lua export). Defaults to Higgsfield CLI while supporting any V2V/I2V/image-gen backend. Use when replicating or adapting reference ads, brand films, title sequences, or viral short videos."
 ---
 
 # AI Video-to-Video Replication (`ai-video-replication`)
